@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: toolscalling
+
+
+  ai:
+    openai:
+      baseurl: https://openrouter.ai/api/v1
+      api-key: ${OPENAI_API_KEY}
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/ecommassistant
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: system123
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+
+#  "nvidia/nemotron-3-ultra-550b-a55b:free"
+
+logging:
+  level:
+    org:
+      springframework:
+        ai:
+          chat:
+            client:
+              advisor: DEBUG
