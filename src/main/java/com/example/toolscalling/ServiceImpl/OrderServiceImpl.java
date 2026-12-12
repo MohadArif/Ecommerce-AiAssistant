@@ -23,7 +23,6 @@ public class OrderServiceImpl implements OrderService {
         this.orderStatusTool = orderStatusTool;
     }
 
-
     @Override
     public void createOrder(Order order) {
 

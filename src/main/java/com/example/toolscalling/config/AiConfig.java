@@ -30,3 +30,14 @@ public class AiConfig {
                 .build();
     }
 }
+
+/**
+ *   this is how we can handle retries and timeout. defaultOptions not provide
+ *   maxRetries and timeout method.
+ */
+//OpenAiChatOptions options = OpenAiChatOptions.builder()
+//        .model("gpt-4o-mini")
+//        .apiKey(System.getenv("OPENAI_API_KEY"))
+//        .maxRetries(3)
+//        .timeout(Duration.ofSeconds(30))
+//        .build();
